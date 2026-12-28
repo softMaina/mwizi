@@ -1,0 +1,22 @@
+# Godot editor cache and local exports
+.godot/
+/android/
+/build/
+/preview/
+/release/
+*.apk
+*.aab
+*.idsig
+*.zip
+*.dat
+*.latents
+
+# Local settings and signing material
+.env
+.env.*
+*.jks
+*.keystore
+*.pem
+*.p12
+export_credentials.cfg
+.DS_Store
